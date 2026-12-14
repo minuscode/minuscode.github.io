@@ -116,11 +116,10 @@
     @include font-size(10px, $line-height: false);
   }
 
-  .funding {
+  .funding-link {
     display: block;
-    max-width: 320px;
+    max-width: 280px;
     margin: 10px auto 0;
-    background-color: #fff;
 
     &:focus {
       outline: 2px solid #fff;
