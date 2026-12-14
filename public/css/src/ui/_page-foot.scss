@@ -4,7 +4,7 @@
 
 .main-footer {
   background-color: $red;
-  padding-top: 60px;
+  padding: 60px 0 20px;
   position: relative;
 
   ul {
@@ -117,18 +117,14 @@
   }
 
   .funding {
+    display: block;
+    max-width: 320px;
+    margin: 10px auto 0;
     background-color: #fff;
-    margin-top: 20px;
-    padding: 10px;
 
-    a {
-      display: block;
-      max-width: 640px;
-      margin: 0 auto;
-
-      &:focus {
-        outline: 2px solid $red;
-      }
+    &:focus {
+      outline: 2px solid #fff;
+      outline-offset: 3px;
     }
 
     img {
